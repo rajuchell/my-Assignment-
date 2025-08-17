@@ -1,0 +1,57 @@
+.contact-container {
+  display: flex;
+  background-color: #1a1a1a;
+  color: white;
+  padding: 30px 30px 30px 30px;
+}
+
+.form-section {
+  flex: 1.3;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-section h2 {
+  margin-bottom: 20px;
+}
+
+.form-section input,
+.form-section select,
+.form-section textarea {
+  padding: 12px;
+  background-color: black;
+  border: 1px solid #444;
+  color: white;
+}
+
+textarea {
+  height: 120px;
+  resize: none;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.checkbox-row a {
+  color: gold;
+}
+
+.enquire-btn {
+  background-color: linear-gradient(294deg, #B8943E, #976621)gold;
+  color: white;
+  padding: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.map-section {
+  flex: 1;
+  height: 500px;
+  margin-left: 30px;
+}

@@ -1,0 +1,195 @@
+/* Navbar.css */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+  /* background: rgba(0, 0, 0, 0.9); */
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  /* backdrop-filter: blur(10px); */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.contact-info {
+  display: flex;
+  align-items: center;
+}
+
+.phone {
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 3.8rem;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.nav-link:hover {
+  color: #d4af37;
+}
+
+.nav-link.active {
+  color: #d4af37;
+}
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #d4af37;
+}
+
+.logo {
+  background: #d4af37;
+  /* width: 50px; */
+  /* height: 50px; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* transform: rotate(45deg); */
+  /* margin: 0 2rem; */
+}
+
+/* Logo Image Styling - USE THIS WHEN YOU ADD YOUR LOGO */
+.logo-img {
+  /* width: 35px; */
+  /* height: 35px; */
+  object-fit: contain;
+  /* transform: rotate(-45deg); */
+  /* filter: brightness(0) invert(1); Makes logo white */
+}
+
+.logo-icon {
+  transform: rotate(-45deg);
+  font-size: 1.5rem;
+  color: white;
+}
+
+.contact-btn {
+  background: linear-gradient(294deg, #B8943E, #976621);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact-btn:hover {
+  background: #b8941f;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 1rem 2rem;
+  }
+  
+  .main-nav {
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+            flex-direction: column;
+        gap: 0rem;
+        padding: 0rem;
+        position: relative;
+  }
+  
+  .main-nav {
+    order: 2;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+  
+  .contact-info {
+    order: 1;
+  }
+  
+  .contact-btn {
+    order: 3;
+  }
+}
+
+.menu-icon {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  right: 1.2rem;
+  top: 1.3rem;
+  font-size: 2rem;
+  position: absolute;
+  z-index: 1101;
+  color: #d4af37;
+}
+
+/* Hamburger and Close Icon */
+.hamburger-icon,
+.close-icon {
+  font-size: 2rem;
+  color: #d4af37;
+  transition: color 0.2s;
+}
+
+/* Responsive: show icon on mobile/tablet */
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background: #242424;
+    flex-direction: column;
+    align-items: stretch;
+    z-index: 1100;
+  }
+  .main-nav.mobile-show {
+   display: flex
+;
+        animation: navfadein 0.4s;
+        position: absolute;
+        padding: 30px;
+        top: 0px;
+  }
+  @keyframes navfadein {
+    from { opacity: 0; transform: translateY(-12px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .nav-link {
+    font-size: 1.1rem;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+  }
+}

@@ -1,0 +1,113 @@
+.clients-section {
+  background: #181818;
+  color: #222;
+  padding: 20px;
+  font-family: 'Montserrat', Arial, sans-serif;
+  min-height: 100vh;
+}
+.clients-title {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 500;
+  letter-spacing: .05em;
+  padding: 48px 0 25px 38px;
+  margin: 0;
+}
+.clients-logos {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 62px;
+  background: transparent;
+  margin-bottom: 30px;
+}
+.client-logo {
+  filter: grayscale(1);
+  opacity: 0.85;
+  height: 40px;
+  background: transparent;
+  object-fit: contain;
+  transition: opacity .2s;
+}
+.client-logo:hover {
+  opacity: 1;
+  filter: none;
+}
+
+.why-choose-container {
+  background: #f7f1e9;
+  color: #181818;
+  margin: 0;
+  padding: 44px 0 48px 0;
+  text-align: center;
+}
+.why-choose-title {
+  font-size: 1.7rem;
+  font-weight: 500;
+  margin-bottom: 35px;
+  letter-spacing: .02em;
+}
+
+.why-choose-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(210px, 1fr));
+  gap: 22px;
+  max-width: 1200px;
+  margin: 0 auto 40px auto;
+}
+.why-choose-card {
+  text-align: left;
+  padding: 0 16px;
+}
+.why-choose-card-title {
+  font-size: 1.08rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #222;
+  letter-spacing: .02em;
+}
+.why-choose-card-desc {
+  margin: 0 0 14px 0;
+  color: #4d4d4d;
+  font-size: 0.97rem;
+}
+.why-choose-read-more {
+  color: #e2a625;
+  font-weight: 600;
+  font-size: 0.98rem;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  letter-spacing: .01em;
+}
+.why-choose-read-more:hover {
+  color: #ad8410;
+}
+
+.why-choose-bottom-text {
+  max-width: 880px;
+  margin: 30px auto 20px auto;
+  font-size: 0.97rem;
+  color: #463c2c;
+  line-height: 1.6;
+  opacity: 0.85;
+}
+
+.enquire-btn {
+  background: #e2a625;
+  color: #fff;
+  font-weight: 700;
+  border: none;
+  border-radius: 2px;
+  padding: 12px 34px;
+  font-size: 1.04rem;
+  cursor: pointer;
+  margin-top: 8px;
+  letter-spacing: .09em;
+  transition: background .18s;
+}
+.enquire-btn:hover {
+  background: #b17b0c;
+}
